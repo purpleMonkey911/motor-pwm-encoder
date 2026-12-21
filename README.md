@@ -10,8 +10,12 @@ For tbis example, we are using a Capacitive Touch sensor for a button.
 
 This example simulates a motorized drawer.
 Operation control is as follows:
-- When power is applied, the drawer will home the motor to find the open and close positions
+- When power is applied, the drawer will home the motor to find the open and close positions (not cpatured in the video below)
 - Handle button operations to toggle drawer in open and close positions
+
+![motor-pwm-encoder](./doc/motor-pwm-encoder.jpg)
+
+[Here](https://youtu.be/UW3igkcbUjs?si=Tv5RwpfHBcv8bQST) is a video of the Drawer simulation
 
 ## Hardware
 - STM32G474 board (e.g. Nucleo board)
